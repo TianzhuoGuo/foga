@@ -1,0 +1,77 @@
+<PAMDataset>
+  <Metadata>
+    <MDI key="DataType">Generic</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>142.5</HistMax>
+        <BucketCount>143</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|0|6|14|19|28|41|50|68|90|123|160|206|253|330|403|496|555|711|874|944|1184|1324|1451|1647|1818|2020|2115|2224|2274|2392|2503|2577|2409|2268|2154|2038|1803|1682|1457|1261|1102|927|747|605|493|380|301|262|211|176|136|120|111|82|72|59|46|34|34|37|31|20|11|20|17|10|19|11|6|12|7|5|5|6|6|4|4|4|2|5|1|5|0|1|6|2|0|3|6|1|1|4|1|1|2|0|2|1|1|2|1|1|2|1|1|1|0|1|1|1|2|2|0|0|0|1|0|0|3|3|0|1|0|0|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">82.4114647950923,69.48272228005615,64.25391518079577</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">142</MDI>
+      <MDI key="STATISTICS_MEAN">47.098493303571</MDI>
+      <MDI key="STATISTICS_MEDIAN">47.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">16</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">9.078076051405</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>136.5</HistMax>
+        <BucketCount>137</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|6|8|9|19|27|36|71|82|111|134|195|243|307|362|416|483|602|697|890|969|1148|1264|1460|1564|1688|1810|1936|2043|2092|2239|2158|2180|2121|2164|2050|1906|1829|1759|1647|1420|1359|1165|1002|836|700|568|479|392|314|256|215|151|126|87|69|61|43|31|20|13|14|16|13|7|11|9|3|5|3|6|4|5|5|1|2|6|0|1|2|1|4|0|0|4|1|1|3|0|0|1|0|2|0|1|0|1|2|2|3|1|0|1|0|2</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">69.48272228005615,85.4684532643405,55.90835861474624</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">136</MDI>
+      <MDI key="STATISTICS_MEAN">63.53691007653</MDI>
+      <MDI key="STATISTICS_MEDIAN">64.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">32</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">9.2449149949765</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>119.5</HistMax>
+        <BucketCount>120</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|1|0|4|13|20|31|40|57|81|147|183|216|345|400|506|630|741|955|1100|1361|1623|1751|2008|2188|2267|2536|2662|2767|2736|2635|2574|2563|2298|2125|1794|1580|1404|1133|888|800|626|504|439|326|225|178|124|123|70|52|60|50|29|30|26|15|10|11|10|8|8|10|5|8|4|7|4|5|1|5|2|0|2|0|2|0|1|4|2|3|1|1|2|1|2|1|0|1|0|0|2|2|1|2|4|1|0|1|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">64.25391518079577,55.90835861474624,61.15826319616003</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">119</MDI>
+      <MDI key="STATISTICS_MEAN">48.756536989795</MDI>
+      <MDI key="STATISTICS_MEDIAN">49.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">20</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">7.8203748756796</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

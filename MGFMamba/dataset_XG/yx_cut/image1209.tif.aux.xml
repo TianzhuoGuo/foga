@@ -1,0 +1,77 @@
+<PAMDataset>
+  <Metadata>
+    <MDI key="DataType">Generic</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>166.5</HistMax>
+        <BucketCount>167</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|2|2|5|4|5|10|12|28|57|75|109|191|260|419|522|762|940|1197|1478|1856|2080|2369|2746|2971|3128|3151|3169|2947|2788|2474|2287|1967|1683|1347|1205|881|710|548|487|363|288|227|169|161|99|115|87|95|76|76|65|73|44|60|51|54|37|57|52|37|40|34|50|33|36|34|26|35|25|29|23|28|27|19|30|22|34|20|24|16|18|25|19|14|15|16|14|10|6|10|11|10|6|13|10|11|4|5|12|16|13|11|8|13|15|8|11|7|12|6|11|5|9|5|5|6|1|4|8|3|2|8|3|3|4|0|0|0|0|1|2|0|0|0|1|0|2|0|0|0|0|0|0|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">116.2343230386088,83.24915102188528,86.36429766305785</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">166</MDI>
+      <MDI key="STATISTICS_MEAN">49.190549266582</MDI>
+      <MDI key="STATISTICS_MEDIAN">48.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">22</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">10.781202300236</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="2">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>173.5</HistMax>
+        <BucketCount>174</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|0|0|1|1|5|11|15|23|27|36|79|89|140|180|290|364|456|606|758|931|1056|1385|1599|1797|2005|2264|2409|2526|2673|2775|2818|2668|2560|2319|2210|2002|1778|1568|1324|1131|924|792|596|499|389|292|221|188|144|115|91|77|83|54|51|42|47|40|42|27|27|35|21|19|21|31|22|29|17|24|19|11|16|18|15|18|20|18|12|15|15|12|11|15|15|8|11|11|9|9|6|8|6|3|4|2|6|1|2|2|2|1|1|2|1|0|1|1|0|1|0|1|0|1|1|0|0|1|0|2|0|0|1|0|0|0|0|0|0|0|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">83.24915102188528,81.27965178913114,67.9692469302275</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">173</MDI>
+      <MDI key="STATISTICS_MEAN">72.30905213648</MDI>
+      <MDI key="STATISTICS_MEDIAN">72.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">41</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">9.0155228239482</MDI>
+    </Metadata>
+  </PAMRasterBand>
+  <PAMRasterBand band="3">
+    <Histograms>
+      <HistItem>
+        <HistMin>-0.5</HistMin>
+        <HistMax>139.5</HistMax>
+        <BucketCount>140</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|0|0|2|2|5|4|5|10|12|26|38|74|106|192|274|442|649|828|1201|1508|1812|2237|2650|2794|3134|3318|3308|3245|3211|3028|2581|2325|2032|1692|1413|1098|875|759|573|397|297|222|171|157|118|92|63|62|58|58|60|41|49|33|47|34|33|40|39|25|28|34|26|30|23|18|28|16|18|23|17|17|14|23|12|12|10|9|18|10|10|14|13|9|17|11|15|13|10|11|8|14|16|7|3|4|9|7|5|1|5|5|5|4|3|0|3|0|2|1|0|0|2|1|0|0|0|0|1|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">ATHEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">86.36429766305785,67.9692469302275,73.9880595196785</MDI>
+      <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+      <MDI key="STATISTICS_MAXIMUM">139</MDI>
+      <MDI key="STATISTICS_MEAN">46.579998405612</MDI>
+      <MDI key="STATISTICS_MEDIAN">46.000000</MDI>
+      <MDI key="STATISTICS_MINIMUM">18</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">8.6016312127223</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
